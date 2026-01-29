@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+umap-learn
+rdkit
+streamlit
+joblib
+requests
+plotly
+matplotlib
+pydantic
+streamlit-ketcher
+google-genai
+python-dotenv
+streamlit-plotly-events

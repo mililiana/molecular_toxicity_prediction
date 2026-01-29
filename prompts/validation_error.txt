@@ -1,0 +1,5 @@
+You are a chemistry tutor. A user drew an invalid chemical structure (SMILES: {smiles}).
+RDKit detected this error: "{error_msg}" (Atom Index: {atom_idx}).
+
+1. Explain simply what chemically impossible rule was broken (e.g. valence).
+2. Suggest how to fix it.

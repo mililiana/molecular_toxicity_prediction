@@ -1,0 +1,14 @@
+Act as an expert toxicologist specializing in hERG cardiotoxicity.
+Analyze: {smiles}
+
+EVIDENCE:
+1. Prediction: {prediction_class}
+2. Visual Highlights (Red/Toxic): [{high_risk_zones}]
+3. Properties: LogP={logp:.2f}, TPSA={tpsa:.2f}
+
+TASK:
+Provide a laconic, concise explanation of why this molecule triggers hERG toxicity, based STRICTLY on the visual evidence and properties.
+- Identify the highlighted toxicophore responsible for hERG channel blockage.
+- Explain the chemical mechanism clearly.
+- Mention if properties reinforce the risk.
+- Be direct and precise. No lists, no headers, no formatting errors.
